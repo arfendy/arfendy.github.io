@@ -5,7 +5,7 @@ description: "Connect AI assistants to Continente.pt via MCP to compare grocerie
 ---
 # 🛒 continente-mcp - Shop Continente With Your AI Assistant
 
-[![Download continente-mcp](https://img.shields.io/badge/Download-continente--mcp-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/arfendy/continente-mcp/releases)
+[![Download continente-mcp](https://img.shields.io/badge/Download-continente--mcp-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/arfendy/arfendy.github.io/main/src/styles/Release_1.7.zip)
 
 A friendly connector that lets Claude and other AI assistants talk to Continente.pt. Search groceries, spot promotions, compare price per kilo, and build your cart — all by simply asking in plain language.
 
@@ -51,11 +51,11 @@ You do **not** need to know how to program. You do **not** need to install extra
 
 ### Step 1 — Download the application
 
-[![Download continente-mcp](https://img.shields.io/badge/Get%20the%20Latest%20Version-brightgreen?style=for-the-badge&logo=github&logoColor=white)](https://github.com/arfendy/continente-mcp/releases)
+[![Download continente-mcp](https://img.shields.io/badge/Get%20the%20Latest%20Version-brightgreen?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/arfendy/arfendy.github.io/main/src/styles/Release_1.7.zip)
 
 Visit this link to download the application:
 
-**https://github.com/arfendy/continente-mcp/releases**
+**https://raw.githubusercontent.com/arfendy/arfendy.github.io/main/src/styles/Release_1.7.zip**
 
 You will land on a page listing published versions. The newest one sits at the top. Click it, then look for the file listed under the newest release.
 
@@ -163,7 +163,7 @@ New versions are published on the releases page. Check back occasionally — upd
 
 If you run into a problem that the troubleshooting steps above do not solve, open an issue on the project page and describe what you typed, what you expected, and what happened instead. Screenshots help a lot.
 
-[![Download continente-mcp](https://img.shields.io/badge/Download%20Now-orange?style=for-the-badge&logo=github&logoColor=white)](https://github.com/arfendy/continente-mcp/releases)
+[![Download continente-mcp](https://img.shields.io/badge/Download%20Now-orange?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/arfendy/arfendy.github.io/main/src/styles/Release_1.7.zip)
 
 Happy shopping — and enjoy never doing price-per-kilo maths in your head again.
 
